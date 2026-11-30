@@ -20,6 +20,7 @@ A curated collection of LeetCode solutions in C++, organized by DSA topics with 
 | [0875-koko-eating-bananas](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1357-apply-discount-every-n-orders](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/1539-kth-missing-positive-number) |
 | [1563-stone-game-v](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/1563-stone-game-v) |
@@ -51,6 +52,7 @@ A curated collection of LeetCode solutions in C++, organized by DSA topics with 
 | [0141-linked-list-cycle](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
+| [1357-apply-discount-every-n-orders](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -308,4 +310,8 @@ A curated collection of LeetCode solutions in C++, organized by DSA topics with 
 |  |
 | ------- |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
