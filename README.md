@@ -28,6 +28,7 @@ A curated collection of LeetCode solutions in C++, organized by DSA topics with 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2029-stone-game-ix](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/2029-stone-game-ix) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -281,6 +282,7 @@ A curated collection of LeetCode solutions in C++, organized by DSA topics with 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/0234-palindrome-linked-list) |
+| [2104-sum-of-subarray-ranges](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 ## Merge Sort
 |  |
 | ------- |
@@ -317,4 +319,8 @@ A curated collection of LeetCode solutions in C++, organized by DSA topics with 
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/1357-apply-discount-every-n-orders) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/itsaniket2007/DSA-LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
